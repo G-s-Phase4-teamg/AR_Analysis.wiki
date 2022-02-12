@@ -3,7 +3,7 @@
 
 1. docker-composerよりlaravel.testを実行 ： `docker-compose exec laravel.test bash`
 
-1. Seederを実行 : `php artisan db:seed --class=TableSeeder`
+1. Seederを実行 : `php artisan db:seed`
 
  # 
 
